@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.streamlit/secrets.toml
+
+# Dataset: download it yourself (see README)
+data/*.csv
+
+# Regenerate with: python -m src.train
+models/*.joblib
